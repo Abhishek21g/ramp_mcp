@@ -95,6 +95,19 @@ Add this to your `claude_desktop_config.json`:
 
 If this file doesn't exist yet, create one in `/<ABSOLUTE-PATH-TO>/Library/Application Support/Claude/`
 
+### Docker
+
+```bash
+docker build -t ramp-mcp .
+docker run --rm -i \
+  -e RAMP_CLIENT_ID=... \
+  -e RAMP_CLIENT_SECRET=... \
+  -e RAMP_ENV=demo \
+  ramp-mcp -s transactions:read,reimbursements:read
+```
+
+See [CONTRIBUTING_DOCKER.md](CONTRIBUTING_DOCKER.md) for Glama listing notes.
+
 ## License
 
 Copyright (c) 2025, Ramp Business Corporation
